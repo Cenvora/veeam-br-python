@@ -1,6 +1,6 @@
 """Guards that pyproject.toml declares what the code actually imports.
 
-Regression test for https://github.com/Cenvora/veeam-br/issues/3, where the
+Regression test for https://github.com/Cenvora/veeam-br-python/issues/3, where the
 generated SDK imported attrs (and, before 0.30.0, python-dateutil) without declaring them.
 """
 

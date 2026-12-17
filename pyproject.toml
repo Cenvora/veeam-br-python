@@ -48,9 +48,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Cenvora/veeam-br"
-Repository = "https://github.com/Cenvora/veeam-br"
-Documentation = "https://github.com/Cenvora/veeam-br#readme"
+Homepage = "https://github.com/Cenvora/veeam-br-python"
+Repository = "https://github.com/Cenvora/veeam-br-python"
+Documentation = "https://github.com/Cenvora/veeam-br-python#readme"
 
 [tool.setuptools_scm]
 version_scheme = "release-branch-semver"
