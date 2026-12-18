@@ -8,6 +8,9 @@
 Veeam Backup & Replication Python API Wrapper
 </h1>
 
+> [!IMPORTANT]
+> **This repository is archived.** The SDK now lives in [Cenvora/veeam-br](https://github.com/Cenvora/veeam-br): one Rust core with Python and Go wrappers. The `veeam-br` package on PyPI is published from there from 1.0.0 on (`pip install -U veeam-br`); the 0.x releases came from this repository.
+
 <h4 align="center">
 Python package for interacting with the Veeam Backup & Replication REST API
 </h4>
